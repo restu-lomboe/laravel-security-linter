@@ -1,0 +1,57 @@
+{
+    "name": "developerawam/laravel-security-linter",
+    "description": "A static analysis security linter for Laravel applications. Detects vulnerabilities before they reach production.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "laravel",
+        "security",
+        "linter",
+        "static-analysis",
+        "vulnerability"
+    ],
+    "authors": [
+        {
+            "name": "developerawam",
+            "email": "hello@developerawam.com"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^11.0|^12.0",
+        "illuminate/console": "^11.0|^12.0",
+        "illuminate/filesystem": "^11.0|^12.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0",
+        "pestphp/pest": "^2.0",
+        "pestphp/pest-plugin-laravel": "^2.0",
+        "laravel/pint": "^1.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Developerawam\\SecurityLinter\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Developerawam\\SecurityLinter\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Developerawam\\SecurityLinter\\SecurityLinterServiceProvider"
+            ]
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/pest",
+        "lint": "vendor/bin/pint"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
